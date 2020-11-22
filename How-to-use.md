@@ -9,6 +9,7 @@
 ![](https://raw.githubusercontent.com/Usergitbit/EchelonExtractor/master/wiki/5.1.jpg)
 ![](https://raw.githubusercontent.com/Usergitbit/EchelonExtractor/master/wiki/5.2.jpg)
 ![](https://raw.githubusercontent.com/Usergitbit/EchelonExtractor/master/wiki/5.3.jpg)
+Note: the echelons shouldn't be cut off else they most likely won't be extracted (it uses aspect ratio to find them).
 ### 6. Open the application by going to [https://usergitbit.github.io/EchelonExtractor/](https://usergitbit.github.io/EchelonExtractor/)
 ### 7. Press the "Choose screenshots" button.
 ### 8. Select the screenshots you previously made.
